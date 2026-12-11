@@ -1,5 +1,15 @@
 # @webdevbynight/test-publish-monolith-npm-release-change
 
+## 0.0.8
+
+### Patch changes
+
+- remove GraphQL test (#24) ([`6bc2b27`](https://github.com/webdevbynight/test-publish-monolith-npm-release-change/commit/6bc2b27c024a8fa1a37d42cb184c30b52e47dd8f))
+
+---
+
+**Full changelog:** [`v0.0.7...v0.0.8`](https://github.com/webdevbynight/test-publish-monolith-npm-release-change/compare/v0.0.7...v0.0.8)
+
 ## 0.0.7
 
 ### Patch changes
